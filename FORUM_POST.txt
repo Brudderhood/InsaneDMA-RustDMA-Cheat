@@ -1,36 +1,33 @@
-[SIZE=6][B]RustDMA - Free 7-Day Beta Access[/B][/SIZE]
+[CENTER][SIZE=7][B]INSANEDMA[/B][/SIZE]
+[SIZE=5][B]RustDMA Cheat - Free 7-Day Private Beta[/B][/SIZE]
 
-Hey,
+[B]SEVEN DAYS FREE | NO PAYMENT | NO PURCHASE REQUIRED[/B][/CENTER]
 
-I am opening RustDMA to a limited number of testers for [B]seven days of completely free access[/B].
+InsaneDMA is opening its RustDMA private beta to a limited number of testers.
 
-The project is still in active development and is not publicly available for purchase. The goal of this beta is to get it running on more setups, find bugs and compatibility issues, and collect honest feedback before a wider release.
+Get [B]seven full days of access completely free[/B], explore the current feature set and tell us exactly what you think. The project is in active development and is not publicly available for purchase right now.
 
-[B]Current features:[/B]
+There is no obligation to buy anything afterwards. This beta is focused on real-world testing, honest feedback and improving the experience before a wider release.
+
+[SIZE=4][B]CURRENT FEATURES[/B][/SIZE]
 
 [LIST]
-[*]ESP
-[*]Web radar
-[*]Aimbot
-[*]No recoil
-[*]Chams
-[*]Base and entity information
-[*]Regular, fast updates
+[*][B]ESP[/B]
+[*][B]Web radar[/B]
+[*][B]Aimbot[/B]
+[*][B]No recoil[/B]
+[*][B]Chams[/B]
+[*][B]Base and entity information[/B]
+[*][B]Regular, fast updates[/B]
 [/LIST]
 
-[B]What I need from testers:[/B]
+[SIZE=4][B]HELP SHAPE INSANEDMA[/B][/SIZE]
 
-Please tell me what you like, what could be improved, and what you would like to see next. Most importantly, report any bugs, crashes, compatibility problems, or unexpected behaviour so I can investigate and fix them.
+We want genuine feedback from testers using different setups. Tell us what works well, what could be improved and which features you want to see next.
 
-There is [B]no obligation to buy anything afterwards[/B]. Just try it for seven days and let me know what you genuinely think.
+Most importantly, please report any bugs, crashes, compatibility problems or unexpected behaviour so they can be investigated and fixed.
 
-[B]Interested?[/B]
-
-Send me a PM, add [B]bigmush[/B] directly on Discord, or join:
-
-[URL=https://discord.gg/PnfR95ADW]discord.gg/PnfR95ADW[/URL]
-
-Mention the [B]7-day RustDMA beta[/B] when you contact me.
+[SIZE=4][B]PRODUCT PREVIEW[/B][/SIZE]
 
 [URL=https://ibb.co/d0HH0ptz][IMG]https://i.ibb.co/7J00JpQ6/Screenshot-2026-08-17-220817.png[/IMG][/URL]
 [URL=https://ibb.co/kZ8FM3Q][IMG]https://i.ibb.co/wtW1YJM/Screenshot-2026-08-17-220506.png[/IMG][/URL]
@@ -38,6 +35,12 @@ Mention the [B]7-day RustDMA beta[/B] when you contact me.
 [URL=https://ibb.co/kgq48qqx][IMG]https://i.ibb.co/WWBkyBB6/Screenshot-2026-08-17-220732.png[/IMG][/URL]
 [URL=https://ibb.co/sddMqMHM][IMG]https://i.ibb.co/nNN5j5C5/Screenshot-2026-08-17-220746.png[/IMG][/URL]
 
-[I]Testers are responsible for following all applicable game, server, and platform rules.[/I]
+[CENTER][SIZE=5][B]CLAIM YOUR FREE 7-DAY ACCESS[/B][/SIZE]
 
-Thanks!
+[URL=https://discord.gg/PnfR95ADW][B]JOIN THE INSANEDMA DISCORD[/B][/URL]
+
+Or add [B]bigmush[/B] directly on Discord.
+
+Mention the [B]7-day RustDMA beta[/B] when you get in touch.[/CENTER]
+
+[I]Advertisement only. Testers are responsible for following all applicable game, server and platform rules.[/I]
