@@ -1,0 +1,43 @@
+[SIZE=6][B]RustDMA - Free 7-Day Beta Access[/B][/SIZE]
+
+Hey,
+
+I am opening RustDMA to a limited number of testers for [B]seven days of completely free access[/B].
+
+The project is still in active development and is not publicly available for purchase. The goal of this beta is to get it running on more setups, find bugs and compatibility issues, and collect honest feedback before a wider release.
+
+[B]Current features:[/B]
+
+[LIST]
+[*]ESP
+[*]Web radar
+[*]Aimbot
+[*]No recoil
+[*]Chams
+[*]Base and entity information
+[*]Regular, fast updates
+[/LIST]
+
+[B]What I need from testers:[/B]
+
+Please tell me what you like, what could be improved, and what you would like to see next. Most importantly, report any bugs, crashes, compatibility problems, or unexpected behaviour so I can investigate and fix them.
+
+There is [B]no obligation to buy anything afterwards[/B]. Just try it for seven days and let me know what you genuinely think.
+
+[B]Interested?[/B]
+
+Send me a PM, add [B]bigmush[/B] directly on Discord, or join:
+
+[URL=https://discord.gg/PnfR95ADW]discord.gg/PnfR95ADW[/URL]
+
+Mention the [B]7-day RustDMA beta[/B] when you contact me.
+
+[URL=https://ibb.co/d0HH0ptz][IMG]https://i.ibb.co/7J00JpQ6/Screenshot-2026-08-17-220817.png[/IMG][/URL]
+[URL=https://ibb.co/kZ8FM3Q][IMG]https://i.ibb.co/wtW1YJM/Screenshot-2026-08-17-220506.png[/IMG][/URL]
+[URL=https://ibb.co/4ZqWPmhK][IMG]https://i.ibb.co/yn90WfHd/Screenshot-2026-08-17-220515.png[/IMG][/URL]
+[URL=https://ibb.co/kgq48qqx][IMG]https://i.ibb.co/WWBkyBB6/Screenshot-2026-08-17-220732.png[/IMG][/URL]
+[URL=https://ibb.co/sddMqMHM][IMG]https://i.ibb.co/nNN5j5C5/Screenshot-2026-08-17-220746.png[/IMG][/URL]
+
+[I]Testers are responsible for following all applicable game, server, and platform rules.[/I]
+
+Thanks!
